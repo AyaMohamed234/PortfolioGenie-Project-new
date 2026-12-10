@@ -20,7 +20,7 @@ export function Footer({ onOpenInfo }: FooterProps) {
             Support
           </button>
         </div>
-      </div>
+      </div>,
     </footer>
   );
 }
